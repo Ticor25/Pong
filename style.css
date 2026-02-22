@@ -1,0 +1,32 @@
+/* Estilo general */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #588;       /* Se expande a #558888 (verde-azulado claro) */
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* Título */
+h1 {
+  margin: 20px 0;
+  color: #ffcc00;         /* Amarillo para resaltar */
+  text-shadow: 2px 2px 4px #000; /* sombra para contraste */
+}
+
+/* Canvas del juego */
+canvas {
+  background: #000;       /* Fondo negro del campo */
+  border: 3px solid #fff; /* Borde blanco */
+  display: block;
+  margin: 0 auto;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.5); /* efecto glow */
+}
+
+/* Texto de instrucciones */
+p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #eee;
+}
